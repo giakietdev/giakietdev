@@ -29,7 +29,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 
 <div align="center">
 
-| **77★ / 8 Forks** | **1,050+** | **4+ Live Apps** | **42 Tables** |
+| **85★ / 7 Forks** | **1,050+** | **4+ Live Apps** | **42 Tables** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests | Production Apps | 100% Supabase RLS |
 
@@ -75,7 +75,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>Open-source (MIT) 60fps CDP theme engine &amp; AI skill (<b>Pure Node.js ≥ 22, Win/macOS/Linux</b>).</p>
       <ul>
         <li>Zero Live Blur 60fps glass, 5 presets, WCAG ≥ 4.5:1 Auto-Match &amp; loopback video server</li>
-        <li><b>77★ &amp; 8 forks</b> · Opt-in Ambient FX, 3 Anime Chibi packs &amp; EN/VI Studio</li>
+        <li><b>85★ &amp; 7 forks</b> · Opt-in Ambient FX, 3 Anime Chibi packs &amp; EN/VI Studio</li>
       </ul>
       <p><a href="https://github.com/giakietdev/antigravity-custom-theme-skill"><b>Explore Repo →</b></a> · <a href="https://giakietdev.id.vn/projects/antigravity-custom-theme-skill"><b>Case Study</b></a></p>
     </td>
@@ -90,7 +90,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 | :--- | :--- | :--- | :--- |
 | **2024–Present** | IT Undergraduate (K24) | **HCMUTE** | Frontend/Full-Stack engineering, architecture & performance |
 | **12/2026** | Hackathon Builder | **HCMUTE Hackathon (`BitHawk`)** | AI Security Shield blocking prompt injection & masking PII |
-| **2026** | Open-Source Author | [antigravity-custom-theme-skill](https://github.com/giakietdev/antigravity-custom-theme-skill) | 60fps glassmorphic theme engine v2.0.1 (MIT) — **77★ & 8 forks** |
+| **2026** | Open-Source Author | [antigravity-custom-theme-skill](https://github.com/giakietdev/antigravity-custom-theme-skill) | 60fps glassmorphic theme engine v2.0.1 (MIT) — **85★ & 7 forks** |
 
 ---
 
