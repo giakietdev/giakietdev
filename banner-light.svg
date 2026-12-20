@@ -180,7 +180,7 @@
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
           font-size="10.2" font-weight="500" letter-spacing="1.4" fill="#3F3F46"
           text-anchor="middle" opacity="0">
-      NEXT.JS <tspan fill="#C2410C">·</tspan> REACT <tspan fill="#C2410C">·</tspan> TYPESCRIPT <tspan fill="#C2410C">·</tspan> NODE.JS <tspan fill="#C2410C">·</tspan> POSTGRESQL <tspan fill="#C2410C">·</tspan> MONGODB <tspan fill="#C2410C">·</tspan> DOCKER
+      NEXT.JS <tspan fill="#C2410C">·</tspan> REACT <tspan fill="#C2410C">·</tspan> TYPESCRIPT <tspan fill="#C2410C">·</tspan> NODE.JS <tspan fill="#C2410C">·</tspan> POSTGRESQL <tspan fill="#C2410C">·</tspan> SUPABASE <tspan fill="#C2410C">·</tspan> DOCKER
       <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.7s" />
     </text>
 
@@ -189,7 +189,7 @@
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
           font-size="9.5" letter-spacing="1" fill="#52525B"
           text-anchor="middle" opacity="0">
-      1,100+ Automated Tests  ·  Zero-COLLSCAN (1–5 ms)  ·  Open-Source Author
+      1,050+ Automated Tests  ·  42 Tables (100% RLS)  ·  Open-Source Author
       <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.95s" />
     </text>
 
