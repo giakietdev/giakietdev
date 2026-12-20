@@ -29,9 +29,9 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 
 <div align="center">
 
-| **77★ / 8 Forks** | **1,100+** | **4+ Live Apps** | **1–5 ms** |
+| **77★ / 8 Forks** | **1,050+** | **4+ Live Apps** | **42 Tables** |
 | :---: | :---: | :---: | :---: |
-| Open-Source Traction | Automated Tests | Production Apps | Query Latency (0 COLLSCAN) |
+| Open-Source Traction | Automated Tests | Production Apps | 100% Supabase RLS |
 
 </div>
 
@@ -46,16 +46,16 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>Multi-departure tour booking &amp; Gemini SSE assistant (<b>Next.js 15, React 19, Prisma 6, PostgreSQL 16</b>).</p>
       <ul>
         <li>Atomic 15-min seat holds &amp; HMAC-SHA256 webhooks (<code>SELECT ... FOR UPDATE</code>)</li>
-        <li><b>154 Vitest + 129 API E2E + 4 Playwright</b>, 19 models, 85 APIs, 12 ADRs</li>
+        <li><b>186 Vitest + 133 API E2E + 4 Playwright</b>, 19 models, 85 APIs, 12 ADRs</li>
       </ul>
       <p><a href="https://travel-vn-kappa.vercel.app"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/TravelVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakietdev/tuyen-dung-IT">VN.ITJobs — IT Job Board &amp; Employer ATS</a></h3>
-      <p>Full-stack IT job board, PWA &amp; inline CV ATS (<b>Express, Pug SSR, Tailwind v4, MongoDB, Docker</b>).</p>
+      <h3><a href="https://github.com/giakietdev/tuyen-dung-IT">VN.ITJobs v2 — IT Recruitment &amp; Verified Reviews</a></h3>
+      <p>Next-gen IT job board, Blind-Vault reviews &amp; Gemini AI (<b>Next.js 16, Drizzle ORM, PostgreSQL 16, Redis</b>).</p>
       <ul>
-        <li><b>1–5 ms</b> indexed queries (0 COLLSCAN / 10k jobs) &amp; Admin 2FA, CSRF, PDF Magic-Bytes</li>
-        <li><b>754 Jest (67 suites) + 5 Playwright E2E</b> &amp; 0-warning ESLint CI</li>
+        <li><b>42 tables (100% Supabase RLS)</b>, Better Auth 2FA, Gemini AI Suite &amp; 3D Puppet Dev-Bot</li>
+        <li><b>521 Vitest (69 files) + 25 Playwright E2E</b> &amp; v1 archive (1–5 ms MongoDB IXSCAN)</li>
       </ul>
       <p><a href="https://vnitjobs.me"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/tuyen-dung-IT/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
@@ -66,7 +66,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>3-portal EdTech, THPT 2025 grader &amp; WebGL 3D lab (<b>Next.js 15, Three.js, KaTeX, Prisma 6, Redis</b>).</p>
       <ul>
         <li>58 VSEPR 3D molecules, Single-Device Session Lock (SSE/Redis) &amp; 128-bit Nonce CSP</li>
-        <li><b>41 pages · 58 APIs · 120 tests</b>, Streamable HTTP MCP Server &amp; <code>npx chemverse-vn</code></li>
+        <li><b>41 pages · 58 APIs · 196 unit + 8 Playwright E2E</b>, Streamable HTTP MCP &amp; <code>npx chemverse-vn</code></li>
       </ul>
       <p><a href="https://chem-verse-vn.vercel.app"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/ChemVerseVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
@@ -100,5 +100,5 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 | :--- | :--- |
 | **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Pug](https://img.shields.io/badge/Pug_SSR-A86454?style=flat-square&logo=pug&logoColor=white) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_%26_OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) |
-| **Data & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Upstash_Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Data & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase_RLS-3FCF8E?style=flat-square&logo=supabase&logoColor=18181B) ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=18181B) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Upstash_Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 | **DevOps, QA & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) |
