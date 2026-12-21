@@ -189,7 +189,7 @@
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
           font-size="9.5" letter-spacing="1" fill="#52525B"
           text-anchor="middle" opacity="0">
-      1,050+ Automated Tests  ·  42 Tables (100% RLS)  ·  Open-Source Author
+      1,150+ Automated Tests  ·  42 Tables (100% RLS)  ·  Open-Source Author
       <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.95s" />
     </text>
 
