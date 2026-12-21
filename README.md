@@ -29,7 +29,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 
 <div align="center">
 
-| **85★ / 7 Forks** | **1,050+** | **4+ Live Apps** | **42 Tables** |
+| **85★ / 7 Forks** | **1,150+** | **4+ Live Apps** | **42 Tables** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests | Production Apps | 100% Supabase RLS |
 
@@ -46,7 +46,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>Multi-departure tour booking &amp; Gemini SSE assistant (<b>Next.js 15, React 19, Prisma 6, PostgreSQL 16</b>).</p>
       <ul>
         <li>Atomic 15-min seat holds &amp; HMAC-SHA256 webhooks (<code>SELECT ... FOR UPDATE</code>)</li>
-        <li><b>186 Vitest + 133 API E2E + 4 Playwright</b>, 19 models, 85 APIs, 12 ADRs</li>
+        <li><b>202 Vitest + 133 API E2E + 4 Playwright</b>, 19 models, 85 APIs, 12 ADRs</li>
       </ul>
       <p><a href="https://travel-vn-kappa.vercel.app"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/TravelVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
@@ -55,7 +55,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>Next-gen IT job board, Blind-Vault reviews &amp; Gemini AI (<b>Next.js 16, Drizzle ORM, PostgreSQL 16, Redis</b>).</p>
       <ul>
         <li><b>42 tables (100% Supabase RLS)</b>, Better Auth 2FA, Gemini AI Suite &amp; 3D Puppet Dev-Bot</li>
-        <li><b>521 Vitest (69 files) + 25 Playwright E2E</b> &amp; v1 archive (1–5 ms MongoDB IXSCAN)</li>
+        <li><b>552 Vitest (73 files) + 25 Playwright E2E</b> &amp; v1 archive (1–5 ms MongoDB IXSCAN)</li>
       </ul>
       <p><a href="https://vnitjobs.me"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/tuyen-dung-IT/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
@@ -66,7 +66,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>3-portal EdTech, THPT 2025 grader &amp; WebGL 3D lab (<b>Next.js 15, Three.js, KaTeX, Prisma 6, Redis</b>).</p>
       <ul>
         <li>58 VSEPR 3D molecules, Single-Device Session Lock (SSE/Redis) &amp; 128-bit Nonce CSP</li>
-        <li><b>41 pages · 58 APIs · 196 unit + 8 Playwright E2E</b>, Streamable HTTP MCP &amp; <code>npx chemverse-vn</code></li>
+        <li><b>43 pages · 64 APIs · 211 unit + 8 Playwright E2E</b>, Streamable HTTP MCP &amp; <code>npx chemverse-vn</code></li>
       </ul>
       <p><a href="https://chem-verse-vn.vercel.app"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/ChemVerseVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
