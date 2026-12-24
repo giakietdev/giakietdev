@@ -29,7 +29,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 
 <div align="center">
 
-| **85★ / 7 Forks** | **1,150+** | **4+ Live Apps** | **42 Tables** |
+| **85★ / 7 Forks** | **1,300+** | **4+ Live Apps** | **46 Tables** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests | Production Apps | 100% Supabase RLS |
 
@@ -54,8 +54,8 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <h3><a href="https://github.com/giakietdev/tuyen-dung-IT">VN.ITJobs v2 — IT Recruitment &amp; Verified Reviews</a></h3>
       <p>Next-gen IT job board, Blind-Vault reviews &amp; Gemini AI (<b>Next.js 16, Drizzle ORM, PostgreSQL 16, Redis</b>).</p>
       <ul>
-        <li><b>42 tables (100% Supabase RLS)</b>, Better Auth 2FA, Gemini AI Suite &amp; 3D Puppet Dev-Bot</li>
-        <li><b>552 Vitest (73 files) + 25 Playwright E2E</b> &amp; v1 archive (1–5 ms MongoDB IXSCAN)</li>
+        <li><b>46 tables (100% Supabase RLS)</b>, Step-Up 2FA, 100% EN/VI, CV Builder &amp; Gemini AI</li>
+        <li><b>695 Vitest (93 files) + 25 Playwright E2E</b>, Smart Discovery &amp; Blind-Vault reviews</li>
       </ul>
       <p><a href="https://vnitjobs.me"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/tuyen-dung-IT/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
