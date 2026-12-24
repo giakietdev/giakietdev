@@ -29,7 +29,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 
 <div align="center">
 
-| **85★ / 7 Forks** | **1,300+** | **4+ Live Apps** | **46 Tables** |
+| **88★ / 7 Forks** | **1,300+** | **4+ Live Apps** | **46 Tables** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests | Production Apps | 100% Supabase RLS |
 
@@ -54,8 +54,8 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <h3><a href="https://github.com/giakietdev/tuyen-dung-IT">VN.ITJobs v2 — IT Recruitment &amp; Verified Reviews</a></h3>
       <p>Next-gen IT job board, Blind-Vault reviews &amp; Gemini AI (<b>Next.js 16, Drizzle ORM, PostgreSQL 16, Redis</b>).</p>
       <ul>
-        <li><b>46 tables (100% Supabase RLS)</b>, Step-Up 2FA, 100% EN/VI, CV Builder &amp; Gemini AI</li>
-        <li><b>695 Vitest (93 files) + 25 Playwright E2E</b>, Smart Discovery &amp; Blind-Vault reviews</li>
+        <li><b>46 tables (100% Supabase RLS)</b>, Step-Up 2FA, <b>3,695 EN/VI keys</b>, CV Builder &amp; <b>-45.5% JS</b></li>
+        <li><b>711 Vitest (96 files) + 25 Playwright E2E</b>, Smart Discovery &amp; Blind-Vault reviews</li>
       </ul>
       <p><a href="https://vnitjobs.me"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/tuyen-dung-IT/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
@@ -71,11 +71,11 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p><a href="https://chem-verse-vn.vercel.app"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/ChemVerseVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakietdev/antigravity-custom-theme-skill">Antigravity Custom Theme Skill v2.0.1</a> <img src="https://img.shields.io/github/stars/giakietdev/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="Stars" align="absmiddle" /></h3>
-      <p>Open-source (MIT) 60fps CDP theme engine &amp; AI skill (<b>Pure Node.js ≥ 22, Win/macOS/Linux</b>).</p>
+      <h3><a href="https://github.com/giakietdev/antigravity-custom-theme-skill">Antigravity Custom Theme Skill v2.1.2</a> <img src="https://img.shields.io/github/stars/giakietdev/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="Stars" align="absmiddle" /></h3>
+      <p>Open-source (MIT) 60fps hybrid CDP theme engine &amp; AI skill (<b>Pure Node.js ≥ 22, Win/macOS/Linux</b>).</p>
       <ul>
-        <li>Zero Live Blur 60fps glass, 5 presets, WCAG ≥ 4.5:1 Auto-Match &amp; loopback video server</li>
-        <li><b>85★ &amp; 7 forks</b> · Opt-in Ambient FX, 3 Anime Chibi packs &amp; EN/VI Studio</li>
+        <li><code>Follow Host/Model</code>, <b>0.023ms Zero-Recalc Overlay</b>, OS IPC lock, 5 presets &amp; video wallpapers</li>
+        <li><b>88★ &amp; 7 forks</b> · 32×32 Pixel-Art &amp; Anime Chibi companions, Scene Presets &amp; 37 tests</li>
       </ul>
       <p><a href="https://github.com/giakietdev/antigravity-custom-theme-skill"><b>Explore Repo →</b></a> · <a href="https://giakietdev.id.vn/projects/antigravity-custom-theme-skill"><b>Case Study</b></a></p>
     </td>
@@ -90,7 +90,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 | :--- | :--- | :--- | :--- |
 | **2024–Present** | IT Undergraduate (K24) | **HCMUTE** | Frontend/Full-Stack engineering, architecture & performance |
 | **12/2026** | Hackathon Builder | **HCMUTE Hackathon (`BitHawk`)** | AI Security Shield blocking prompt injection & masking PII |
-| **2026** | Open-Source Author | [antigravity-custom-theme-skill](https://github.com/giakietdev/antigravity-custom-theme-skill) | 60fps glassmorphic theme engine v2.0.1 (MIT) — **85★ & 7 forks** |
+| **2026** | Open-Source Author | [antigravity-custom-theme-skill](https://github.com/giakietdev/antigravity-custom-theme-skill) | 60fps hybrid theme engine v2.1.2 (MIT) — **88★ & 7 forks** |
 
 ---
 
